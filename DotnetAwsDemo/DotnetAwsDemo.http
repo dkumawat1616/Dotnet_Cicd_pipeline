@@ -1,0 +1,6 @@
+@DotnetAwsDemo_HostAddress = http://localhost:5071
+
+GET {{DotnetAwsDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
